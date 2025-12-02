@@ -9,10 +9,10 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>saeed.sorkh.microservice</groupId>
-	<artifactId>Micro-Service</artifactId>
+	<artifactId>Micro-Service-A</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<packaging>war</packaging>
-	<name>Micro-Service</name>
+	<name>Micro-Service-A</name>
 	<description>Demo project for Spring Boot</description>
 	<url/>
 	<licenses>

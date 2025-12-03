@@ -4,10 +4,10 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class MicroServiceApplication {
+public class MicroServiceAApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(MicroServiceApplication.class, args);
+		SpringApplication.run(MicroServiceAApplication.class, args);
 	}
 
 }
